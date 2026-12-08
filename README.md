@@ -1,43 +1,46 @@
-# python-cursoemvideo
+![Python Portfolio](docs/images/cover.svg)
 
-Resoluções dos desafios do curso de **Python 3** do [Curso em Vídeo](https://www.cursoemvideo.com/curso/python-3-mundo-1/), do professor Gustavo Guanabara.
+# Python Portfolio
 
-Estudo por conta própria, resolvendo os desafios na ordem do curso e escrevendo
-variações próprias quando quero fixar um conceito.
+**Python and SQL practice repository: exercises, problem solving, and programming foundations.**
 
-## Progresso
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 
-| Mundo | Conteúdo | Situação |
-|---|---|---|
-| Mundo 1 | Fundamentos, condições, laços | Concluído |
-| Mundo 2 | Listas, tuplas, dicionários, funções | Concluído |
-| Mundo 3 | Módulos e pacotes, arquivos | Em andamento — até o desafio 105 do curso |
+**Status:** Technical learning repository — exercises are study material, not a production product.
 
-## Organização
+## What Is Here
 
-Todos os arquivos ficam em [`exercicios/`](exercicios), numerados em sequência
-(`ex001.py` a `ex187.py`).
+- Python exercises from Curso em Vídeo (Gustavo Guanabara), Worlds 1–4
+- SQL exercises and study summaries
+- Small practice projects and algorithm exercises
 
-**A numeração dos arquivos é minha, não é o número do desafio no curso.** Ela segue
-a ordem em que eu resolvi as coisas e inclui variações que não fazem parte da lista
-oficial. Cada arquivo diz na segunda linha de onde ele veio:
+## How It Works
 
-| Cabeçalho | Significado | Quantos |
-|---|---|---|
-| `Curso em Vídeo - desafio oficial (seu código)` | Desafio do curso, resolvido por mim | 137 |
-| `Extra - fora do curso (seu código / variação)` | Exercício ou variação que eu inventei para praticar | 20 |
-| `Curso em Vídeo - desafio oficial (complementado)` | Desafio do curso cuja solução **não** foi escrita por mim | 30 |
+![Learning flow](docs/images/architecture.svg)
 
-Os 30 arquivos marcados como *complementado* estão aqui só para a lista ficar
-completa. Eles não são trabalho meu e estão sinalizados por isso.
+```mermaid
+flowchart LR
+    Problem[Exercise problem] --> Code[Python solution]
+    Code --> Run[Run and observe output]
+    Run --> Review[Review concepts]
+    Review --> Next[Next exercise]
+```
 
-## Ferramentas
+## Concepts Practiced
 
-[`ferramentas/criar_exercicios.py`](ferramentas/criar_exercicios.py) — script que usei
-para organizar os arquivos soltos nesta estrutura.
+Variables and data types · conditionals · loops · functions · lists, tuples, and dictionaries · modules · error handling · file handling · object-oriented programming foundations · SQL queries
 
-## Como rodar
+## Running an Exercise
 
 ```bash
-python3 exercicios/ex001.py
+git clone https://github.com/marianavagostini-byte/python-cursoemvideo.git
+cd python-cursoemvideo
+python path/to/exercise.py
 ```
+
+Each exercise is a standalone script; check the file header or folder name for its topic.
+
+## Author
+
+**Mariana Vieira** · [GitHub](https://github.com/marianavagostini-byte) · [LinkedIn](https://www.linkedin.com/in/mariana-vieira-1b4980213/)
