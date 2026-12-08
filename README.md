@@ -27,6 +27,32 @@ flowchart LR
     Review --> Next[Next exercise]
 ```
 
+## Progress and Authorship
+
+| World | Status |
+|---|---|
+| Mundo 1 | Completed |
+| Mundo 2 | Completed |
+| Mundo 3 | In progress up to challenge 105 |
+
+| Authorship | Count |
+|---|---:|
+| Official exercises — Mariana's code | 137 |
+| Extra exercises — Mariana's code | 20 |
+| Official exercises complemented — NOT written by Mariana | 30 |
+
+Real execution example:
+
+```bash
+python exercicios/ex001.py
+```
+
+Output:
+
+```text
+Olá, Mundo!
+```
+
 ## Concepts Practiced
 
 Variables and data types · conditionals · loops · functions · lists, tuples, and dictionaries · modules · error handling · file handling · object-oriented programming foundations · SQL queries
